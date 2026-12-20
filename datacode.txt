@@ -1,0 +1,8 @@
+git init
+git add .
+git commit -m "Instalacion inicial cliente"
+git branch -M main
+git remote add origin https://github.com/demon6048/clinicainformaticaoz.git
+git push -u origin main
+
+
